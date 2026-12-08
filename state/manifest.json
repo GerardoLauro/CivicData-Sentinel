@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "runs": 297,
-  "database_bytes": 109563904,
-  "compressed_bytes": 29401827,
+  "runs": 300,
+  "database_bytes": 110059520,
+  "compressed_bytes": 29521626,
   "limit_bytes": 250000000,
   "archive_limit_bytes": 90000000,
   "capacity_warning": false,
-  "database_sha256": "2ff4ca38f892a6727c11ec8ce6285f1d6c9d7e4c487ea65b162cb76d13fe194a",
-  "compressed_sha256": "1495bd8c2019f35ee80ec54faefef2162ba85ba981cd47be15479c5a98b8bb5c"
+  "database_sha256": "daf8d5aa6dfd6771902c9a367e06b867c6296528ab49a4d5bd718d94d77f6ddf",
+  "compressed_sha256": "df5063ecb5e7f640321c4ba017e3f172bef0f4dcb9672c66dbce62fef166ef70"
 }
